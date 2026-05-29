@@ -1,0 +1,28 @@
+# Python compiled files
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+env/
+venv/
+ENV/
+.env
+.venv
+
+# Virtual environments
+pip-log.txt
+pip-delete-this-directory.txt
+
+# Editor / IDE configs
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# Vercel deployments
+.vercel/
+
+# OS metadata
+.DS_Store
+Thumbs.db

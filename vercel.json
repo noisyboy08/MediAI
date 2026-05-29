@@ -1,0 +1,14 @@
+{
+  "builds": [
+    {
+      "src": "Healthcare-main/main.py",
+      "use": "@vercel/python"
+    }
+  ],
+  "routes": [
+    {
+      "src": "/(.*)",
+      "dest": "Healthcare-main/main.py"
+    }
+  ]
+}
